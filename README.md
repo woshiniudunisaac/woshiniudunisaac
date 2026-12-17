@@ -11,19 +11,6 @@
 
 ---
 
-### 开源项目
-
-| 项目 | 方向 | 解决什么问题 |
-| :--- | :--- | :--- |
-| [**FavBrain**](https://github.com/woshiniudunisaac/FavBrain) | 个人上下文底座 | 把吃灰的收藏链接、视频、播客与 GitHub Stars 变成可检索的本地知识库和可复用 `SKILL.md`（支持模块化 Pattern 管道与异步队列，0 爬虫、0 隐私依赖）。 |
-| [**china-ai-creator-skills**](https://github.com/woshiniudunisaac/china-ai-creator-skills) | AI Skills | 中国一线 AI 创业者与科技创作者思维操作系统 Skill 合集（陈冕 / 闫俊杰 / 影视飓风 Tim）。 |
-| [**token-lens**](https://github.com/woshiniudunisaac/token-lens) | Agent 可观测 | Orca 原生每日 AI Token 消耗分析插件——按项目、工作区与定时任务/主动对话透明记账，本地优先。 |
-| [**nuwa-skill**](https://github.com/woshiniudunisaac/nuwa-skill) | 认知蒸馏 | 蒸馏任何人的思维方式（心智模型、决策启发式、表达 DNA），生成可直接调用的 Agent Skill。 |
-
-*（即将开源：**`skydive-skill`** — 支持 macOS + Windows 自动降级与社区 Prompt 市场化的控屏 Skill。）*
-
----
-
 ### 聚焦方向
 
 - **AI Skills 与个人上下文底座**：把碎片信息、思维框架与高频操作封装成 Agent 可直接复用的 Skill。
